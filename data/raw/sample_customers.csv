@@ -1,0 +1,10 @@
+customer_id,username,first_name,last_name,email,city,zipcode
+101,aarav_s,Aarav,Sharma,AARAV.SHARMA@example.com,Pune,411001
+102,priya_p,Priya,Patel,priya.patel@example.com,Mumbai,400001
+103,rohan_v,Rohan,Verma,rohan.verma@example.com,Bengaluru,560001
+104,neha_k,Neha,Kulkarni,neha.kulkarni@example.com,Pune,411038
+105,vikram_n,Vikram,Nair,vikram.nair@example.com,Chennai,600001
+106,ananya_r,Ananya,Rao,ananya.rao@example.com,Hyderabad,500001
+102,priya_p,Priya,Patel,priya.patel@example.com,Mumbai,400001
+107,bad_email,Bad,User,not-an-email,Delhi,110001
+108,missing_email,No,Email,,Jaipur,302001
