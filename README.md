@@ -1,6 +1,9 @@
 # E-Commerce End-to-End Batch ETL Data Pipeline
 
-A batch ETL pipeline built with **Python, Pandas, Pandera, SQLAlchemy, and MySQL 8.0** that extracts e-commerce data from either a **public REST API (FakeStore API)** or **local CSV files**, cleans and validates records with a **reject table**, and loads a **star schema data warehouse** using **idempotent upserts**.
+> **Author:** Nikhil Patil  
+> **Project Type:** Foundational Data Engineering Portfolio Project
+
+My first end-to-end Data Engineering project demonstrating a clean, modular batch ETL pipeline built with **Python, Pandas, Pandera, SQLAlchemy, and MySQL 8.0**. It extracts e-commerce data from either a **public REST API (FakeStore API)** or **local CSV files**, cleans and validates records with a **reject table**, and loads a **star schema data warehouse** using **idempotent upserts**.
 
 Runs **locally on Windows without Docker** (using your installed MySQL 8.0 + Windows Task Scheduler), and also includes **optional Docker + cron** configuration when you are ready to containerize it.
 
@@ -124,3 +127,8 @@ docker compose up --build -d
 docker compose logs -f etl
 ```
 The container runs an initial batch load and then triggers daily runs via `cron` (`docker/crontab`).
+
+## Author
+
+**Nikhil Patil**  
+Aspiring Data Engineer — E-Commerce Batch ETL Pipeline (Python • Pandas • MySQL • Docker)
