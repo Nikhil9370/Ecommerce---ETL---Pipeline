@@ -111,12 +111,11 @@ GitHub Actions (`.github/workflows/ci.yml`) automatically runs linting, tests (w
 
 ## Screenshots
 
-Save screenshots inside [`docs/`](docs/README.md) (`workbench_analytics.png` and `etl_run_log.png`) and uncomment the lines below:
-
-<!--
+### Analytical SQL Results (Top Products Ranked per Category)
 ![MySQL Workbench Analytical Query Results](docs/workbench_analytics.png)
-![ETL Run Log and Rejected Records](docs/etl_run_log.png)
--->
+
+### Pipeline Audit Log (`etl_run_log`)
+![ETL Run Log Results](docs/etl_run_log.png)
 
 ## Optional: Run With Docker + Cron
 
